@@ -1,8 +1,8 @@
 {
-    "main/accessWideners/transformer.accesswidener": "ba00ea5f7698caac5e9b7d1520afacae",
-    "main/classTweakers/transformer.classtweaker": "1d0a865c37db1f2cd019b13a490b56e2",
+    "main/accessWideners/transformer.accesswidener": "86247036b5fa2f52197f0f03c3d02200",
+    "main/classTweakers/transformer.classtweaker": "fc0db3a9227b0c12ce94d848fc8ee5f7",
     "main/accessTransformers/transformer.cfg": "27d0b3c6ecc614ab671aa7343858d56f",
-    "fabric/accessWideners/transformer.accesswidener": "37d4ef13e38f320455441b208270c14b",
-    "fabric/classTweakers/transformer.classtweaker": "f8e88448e988b716c3cdb44bee2f804c",
+    "fabric/accessWideners/transformer.accesswidener": "799aa1b52f002201932d50d6da472897",
+    "fabric/classTweakers/transformer.classtweaker": "0667e4630cb3d4f61b659daadaf81ced",
     "neoforge/accessTransformers/transformer.cfg": "ba485ae63ca88803e77ec7ef2fbd37dd"
 }
